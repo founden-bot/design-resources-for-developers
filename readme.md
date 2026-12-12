@@ -1346,6 +1346,7 @@ Available for MacOS, Linux, & Windows<br>
 | [Google Web Designer](https://webdesigner.withgoogle.com/)| Create engaging, interactive HTML5-based designs and motion graphics that can run on any device. |
 | [Origami Studio](https://origami.design)| Interactive interface design tool created by Facebook: For mac only |
 | [ItsPaint](https://itspaintmac.com)| Free & open source native Mac paint app: blank canvas at any size, crop, and screenshot markup |
+| [SnapApp](https://snapapp.im/)| Native Mac snipping tool for free screenshot markup (arrows, boxes, text, highlights) plus 11 free zero-upload browser screenshot tools |
 
 <div align="right">
     <b><a href="#table-of-contents">↥ Back To Top</a></b>
